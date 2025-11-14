@@ -2,8 +2,8 @@
 
 A production-style chat app with secure signup/login & email verification, WebSocket messaging, emoji reactions, read/delivered receipts, room invites (code & deep-link), search, and a responsive dark UI.
 
-**Frontend (Vercel):** https://pychatx.vercel.app  
-**Backend (Render):** https://pychatx-backend.onrender.com  
+**Frontend (Vercel):** https://multi-user-chatting-system.vercel.app/
+**Backend (Render):** https://multi-user-chatting-system.onrender.com  
 **Database:** Neon Postgres
 
 ---
